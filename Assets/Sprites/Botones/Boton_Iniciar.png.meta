@@ -1,0 +1,2363 @@
+fileFormatVersion: 2
+guid: 986e44d67108a8442a7ddc28fd7dcc0e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -573388607782296830
+    second: Boton_Iniciar_0
+  - first:
+      213: -1347103107885684776
+    second: Boton_Iniciar_1
+  - first:
+      213: 486228437793572064
+    second: Boton_Iniciar_2
+  - first:
+      213: 4225217792427641653
+    second: Boton_Iniciar_3
+  - first:
+      213: 3912957918541805968
+    second: Boton_Iniciar_4
+  - first:
+      213: -3054847054281704557
+    second: Boton_Iniciar_5
+  - first:
+      213: -3302957642359571146
+    second: Boton_Iniciar_6
+  - first:
+      213: 5081110860014720917
+    second: Boton_Iniciar_7
+  - first:
+      213: 4088056657226778119
+    second: Boton_Iniciar_8
+  - first:
+      213: -648186678157840889
+    second: Boton_Iniciar_9
+  - first:
+      213: -3327253581326635439
+    second: Boton_Iniciar_10
+  - first:
+      213: 358747910955015872
+    second: Boton_Iniciar_11
+  - first:
+      213: -4907756176342764749
+    second: Boton_Iniciar_12
+  - first:
+      213: 8635649416920617506
+    second: Boton_Iniciar_13
+  - first:
+      213: 3408850014797305968
+    second: Boton_Iniciar_14
+  - first:
+      213: -655649058508549121
+    second: Boton_Iniciar_15
+  - first:
+      213: -1661956057213593548
+    second: Boton_Iniciar_16
+  - first:
+      213: 7718404620238069839
+    second: Boton_Iniciar_17
+  - first:
+      213: 1062381062757664362
+    second: Boton_Iniciar_18
+  - first:
+      213: 6763604542156662396
+    second: Boton_Iniciar_19
+  - first:
+      213: 1564705470497834821
+    second: Boton_Iniciar_20
+  - first:
+      213: -6906737450553842507
+    second: Boton_Iniciar_21
+  - first:
+      213: -4129151579713394191
+    second: Boton_Iniciar_22
+  - first:
+      213: 435694837400735633
+    second: Boton_Iniciar_23
+  - first:
+      213: 8414574323185367512
+    second: Boton_Iniciar_24
+  - first:
+      213: 5168124574307485972
+    second: Boton_Iniciar_25
+  - first:
+      213: -3031548273247617011
+    second: Boton_Iniciar_26
+  - first:
+      213: 1709525216337295337
+    second: Boton_Iniciar_27
+  - first:
+      213: 4357697144804587360
+    second: Boton_Iniciar_28
+  - first:
+      213: -1175867146375947382
+    second: Boton_Iniciar_29
+  - first:
+      213: 7067642076540460357
+    second: Boton_Iniciar_30
+  - first:
+      213: 3021934768306544835
+    second: Boton_Iniciar_31
+  - first:
+      213: -2553872366914516544
+    second: Boton_Iniciar_32
+  - first:
+      213: 4355567345543098686
+    second: Boton_Iniciar_33
+  - first:
+      213: 8794364047256588207
+    second: Boton_Iniciar_34
+  - first:
+      213: 7773864112586513743
+    second: Boton_Iniciar_35
+  - first:
+      213: -6873311810722617065
+    second: Boton_Iniciar_36
+  - first:
+      213: -4189671608962503201
+    second: Boton_Iniciar_37
+  - first:
+      213: 2497025081361742321
+    second: Boton_Iniciar_38
+  - first:
+      213: -3177407580469163988
+    second: Boton_Iniciar_39
+  - first:
+      213: -7494140074072494266
+    second: Boton_Iniciar_40
+  - first:
+      213: 468286188658797652
+    second: Boton_Iniciar_41
+  - first:
+      213: -8695481555151688632
+    second: Boton_Iniciar_42
+  - first:
+      213: -1473080454506728761
+    second: Boton_Iniciar_43
+  - first:
+      213: 7739486166020916974
+    second: Boton_Iniciar_44
+  - first:
+      213: -7057001983715213634
+    second: Boton_Iniciar_45
+  - first:
+      213: -8656118436408658785
+    second: Boton_Iniciar_46
+  - first:
+      213: 6049192919661024920
+    second: Boton_Iniciar_47
+  - first:
+      213: -3756633837969902437
+    second: Boton_Iniciar_48
+  - first:
+      213: 5875241445011555935
+    second: Boton_Iniciar_49
+  - first:
+      213: -6298281414940133792
+    second: Boton_Iniciar_50
+  - first:
+      213: 584759022398591690
+    second: Boton_Iniciar_51
+  - first:
+      213: -8550406015325317938
+    second: Boton_Iniciar_52
+  - first:
+      213: -691766475497887032
+    second: Boton_Iniciar_53
+  - first:
+      213: 6447495842568003074
+    second: Boton_Iniciar_54
+  - first:
+      213: -8268559054430011210
+    second: Boton_Iniciar_55
+  - first:
+      213: -1605597119650076489
+    second: Boton_Iniciar_56
+  - first:
+      213: -7972471812724109707
+    second: Boton_Iniciar_57
+  - first:
+      213: 2331934560937830068
+    second: Boton_Iniciar_58
+  - first:
+      213: 770231138229230270
+    second: Boton_Iniciar_59
+  - first:
+      213: -8639240283074716477
+    second: Boton_Iniciar_60
+  - first:
+      213: -3908374735401421821
+    second: Boton_Iniciar_61
+  - first:
+      213: 1843229321902898734
+    second: Boton_Iniciar_62
+  - first:
+      213: 677900814140078412
+    second: Boton_Iniciar_63
+  - first:
+      213: 7268650474358364127
+    second: Boton_Iniciar_64
+  - first:
+      213: 7225856764850177291
+    second: Boton_Iniciar_65
+  - first:
+      213: 7468818172128378020
+    second: Boton_Iniciar_66
+  - first:
+      213: -2416929253858503858
+    second: Boton_Iniciar_67
+  - first:
+      213: 1572349074242829411
+    second: Boton_Iniciar_68
+  - first:
+      213: -5079722627450488952
+    second: Boton_Iniciar_69
+  - first:
+      213: 304215656060779375
+    second: Boton_Iniciar_70
+  - first:
+      213: 8694336036714980559
+    second: Boton_Iniciar_71
+  - first:
+      213: 5143203091087827895
+    second: Boton_Iniciar_72
+  - first:
+      213: 2287117337411234853
+    second: Boton_Iniciar_73
+  - first:
+      213: -4149714842911451544
+    second: Boton_Iniciar_74
+  - first:
+      213: -2871353132905500845
+    second: Boton_Iniciar_75
+  - first:
+      213: -2141064951070587944
+    second: Boton_Iniciar_76
+  - first:
+      213: -160051355633650094
+    second: Boton_Iniciar_77
+  - first:
+      213: -5658611899612340972
+    second: Boton_Iniciar_78
+  - first:
+      213: -6304817058681551591
+    second: Boton_Iniciar_79
+  - first:
+      213: 2906153574676817064
+    second: Boton_Iniciar_80
+  - first:
+      213: -5195719158690470040
+    second: Boton_Iniciar_81
+  - first:
+      213: 3634595079736583716
+    second: Boton_Iniciar_82
+  - first:
+      213: -3788331648716819639
+    second: Boton_Iniciar_83
+  - first:
+      213: -4379126224305074827
+    second: Boton_Iniciar_84
+  - first:
+      213: 2208736637250887956
+    second: Boton_Iniciar_85
+  - first:
+      213: 472626842494045744
+    second: Boton_Iniciar_86
+  - first:
+      213: -4610482769259851429
+    second: Boton_Iniciar_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boton_Iniciar_0
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 708
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20361e2691aea08f0800000000000000
+      internalID: -573388607782296830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_1
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 676
+        width: 98
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d726a25cd02e4de0800000000000000
+      internalID: -1347103107885684776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_2
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 670
+        width: 20
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e40162203e6fb600800000000000000
+      internalID: 486228437793572064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_3
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 700
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b4f40323df2aa30800000000000000
+      internalID: 4225217792427641653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_4
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 682
+        width: 39
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0997cb3ce7e9d4630800000000000000
+      internalID: 3912957918541805968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_5
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 684
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39bf3661ac00b95d0800000000000000
+      internalID: -3054847054281704557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_6
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 692
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63dfefa26898922d0800000000000000
+      internalID: -3302957642359571146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_7
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 692
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5979e83086bb38640800000000000000
+      internalID: 5081110860014720917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_8
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 684
+        width: 174
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7064cabced1bbb830800000000000000
+      internalID: 4088056657226778119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_9
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 684
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ee24486ad2107f0800000000000000
+      internalID: -648186678157840889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_10
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 682
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e216f0f7833d1d0800000000000000
+      internalID: -3327253581326635439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_11
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 700
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce136403578af400800000000000000
+      internalID: 358747910955015872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_12
+      rect:
+        serializedVersion: 2
+        x: 1805
+        y: 688
+        width: 31
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3333cd092c524ebb0800000000000000
+      internalID: -4907756176342764749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_13
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 683
+        width: 39
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222dc5c146df7d770800000000000000
+      internalID: 8635649416920617506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_14
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 98
+        width: 1725
+        height: 515
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0781490170bae4f20800000000000000
+      internalID: 3408850014797305968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_15
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 683
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff35742b7aaa6e6f0800000000000000
+      internalID: -655649058508549121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_16
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 674
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438997975cb8fe8e0800000000000000
+      internalID: -1661956057213593548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_17
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 676
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f402606bb184d1b60800000000000000
+      internalID: 7718404620238069839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_18
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 682
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66c5c5a2f55ebe00800000000000000
+      internalID: 1062381062757664362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_19
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 682
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c766778fe762ddd50800000000000000
+      internalID: 6763604542156662396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_20
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 638
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5474223d553f6b510800000000000000
+      internalID: 1564705470497834821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_21
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 684
+        width: 45
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4e9d6d1e65620a0800000000000000
+      internalID: -6906737450553842507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_22
+      rect:
+        serializedVersion: 2
+        x: 1801
+        y: 678
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9a073f38e42b6c0800000000000000
+      internalID: -4129151579713394191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_23
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 675
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f0ebd6526eb0600800000000000000
+      internalID: 435694837400735633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_24
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 651
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9369db3c296c470800000000000000
+      internalID: 8414574323185367512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_25
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 673
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419809e1bedd8b740800000000000000
+      internalID: 5168124574307485972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_26
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 643
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0080a548e6cde5d0800000000000000
+      internalID: -3031548273247617011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_27
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 669
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e77b56702479b710800000000000000
+      internalID: 1709525216337295337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_28
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 663
+        width: 5
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067bfc21776a97c30800000000000000
+      internalID: 4357697144804587360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_29
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 668
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b95357f0b7eafe0800000000000000
+      internalID: -1175867146375947382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_30
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 668
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d5ccbc50f451260800000000000000
+      internalID: 7067642076540460357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_31
+      rect:
+        serializedVersion: 2
+        x: 1602
+        y: 655
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0605f29a110f920800000000000000
+      internalID: 3021934768306544835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_32
+      rect:
+        serializedVersion: 2
+        x: 1745
+        y: 660
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9cf500d92de8cd0800000000000000
+      internalID: -2553872366914516544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_33
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 650
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31336a8c65127c30800000000000000
+      internalID: 4355567345543098686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_34
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 621
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf0236a18bdb0a70800000000000000
+      internalID: 8794364047256588207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_35
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 646
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d50e2093052eb60800000000000000
+      internalID: 7773864112586513743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_36
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 646
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719a16313571d90a0800000000000000
+      internalID: -6873311810722617065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_37
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 625
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd20469edb4bd5c0800000000000000
+      internalID: -4189671608962503201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_38
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 630
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9bec9e41737a220800000000000000
+      internalID: 2497025081361742321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_39
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 615
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c288083e3a497e3d0800000000000000
+      internalID: -3177407580469163988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_40
+      rect:
+        serializedVersion: 2
+        x: 1859
+        y: 635
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64fa3ebee477ff790800000000000000
+      internalID: -7494140074072494266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_41
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 615
+        width: 5
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45caa38becfaf7600800000000000000
+      internalID: 468286188658797652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_42
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 613
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ce832a891735780800000000000000
+      internalID: -8695481555151688632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_43
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 612
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c23e8f91219e8be0800000000000000
+      internalID: -1473080454506728761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_44
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 487
+        width: 86
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee60ab599ad286b60800000000000000
+      internalID: 7739486166020916974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_45
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 515
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe7d6dd51e701e90800000000000000
+      internalID: -7057001983715213634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_46
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 466
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94f628e42a4fd780800000000000000
+      internalID: -8656118436408658785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_47
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 451
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896143219ec03f350800000000000000
+      internalID: 6049192919661024920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_48
+      rect:
+        serializedVersion: 2
+        x: 2020
+        y: 458
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9477988d61cddbc0800000000000000
+      internalID: -3756633837969902437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_49
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 350
+        width: 54
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f56019347fc098150800000000000000
+      internalID: 5875241445011555935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_50
+      rect:
+        serializedVersion: 2
+        x: 2042
+        y: 314
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0667c0f3c620898a0800000000000000
+      internalID: -6298281414940133792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_51
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 277
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2d5419b3b7d1800800000000000000
+      internalID: 584759022398591690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_52
+      rect:
+        serializedVersion: 2
+        x: 2018
+        y: 281
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4db23f70bd65980800000000000000
+      internalID: -8550406015325317938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_53
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 199
+        width: 15
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8caac604e0a5666f0800000000000000
+      internalID: -691766475497887032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_54
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 54
+        width: 56
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ed21bfe4b1a7950800000000000000
+      internalID: 6447495842568003074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_55
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 161
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b00c54495d204d80800000000000000
+      internalID: -8268559054430011210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_56
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 170
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8edde2de5c7b9e0800000000000000
+      internalID: -1605597119650076489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_57
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 85
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ec3c450271c5190800000000000000
+      internalID: -7972471812724109707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_58
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 64
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6e728c022bc5020800000000000000
+      internalID: 2331934560937830068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_59
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 84
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba191da32960ba00800000000000000
+      internalID: 770231138229230270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_60
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 84
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc16163cb04b1880800000000000000
+      internalID: -8639240283074716477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_61
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 64
+        width: 73
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3047947b2e9a2c9c0800000000000000
+      internalID: -3908374735401421821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_62
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 63
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e3b9b6d47749910800000000000000
+      internalID: 1843229321902898734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_63
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 68
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4974c3e233686900800000000000000
+      internalID: 677900814140078412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_64
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 76
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7da90781f6fd460800000000000000
+      internalID: 7268650474358364127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_65
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 61
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b058fb28176674460800000000000000
+      internalID: 7225856764850177291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_66
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 69
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4acb1b95e8296a760800000000000000
+      internalID: 7468818172128378020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_67
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 64
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e43938826a7557ed0800000000000000
+      internalID: -2416929253858503858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_68
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 66
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c7821072b12d510800000000000000
+      internalID: 1572349074242829411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_69
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 63
+        width: 41
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 887bc411f233189b0800000000000000
+      internalID: -5079722627450488952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_70
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 58
+        width: 46
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b7d92078ac83400800000000000000
+      internalID: 304215656060779375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_71
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 68
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc426429f8c78a870800000000000000
+      internalID: 8694336036714980559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_72
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 67
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b32bf326f3506740800000000000000
+      internalID: 5143203091087827895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_73
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 65
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ca808c9197dbf10800000000000000
+      internalID: 2287117337411234853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_74
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 66
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866d81526504966c0800000000000000
+      internalID: -4149714842911451544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_75
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 61
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f6678e987e628d0800000000000000
+      internalID: -2871353132905500845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_76
+      rect:
+        serializedVersion: 2
+        x: 1793
+        y: 55
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3066655c86942e0800000000000000
+      internalID: -2141064951070587944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_77
+      rect:
+        serializedVersion: 2
+        x: 1841
+        y: 66
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256f2a9d32267cdf0800000000000000
+      internalID: -160051355633650094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_78
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 42
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ddec935729871b0800000000000000
+      internalID: -5658611899612340972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_79
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 30
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915867b1a4ac088a0800000000000000
+      internalID: -6304817058681551591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_80
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 42
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4e759574bb45820800000000000000
+      internalID: 2906153574676817064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_81
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 46
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867209904f815e7b0800000000000000
+      internalID: -5195719158690470040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_82
+      rect:
+        serializedVersion: 2
+        x: 1855
+        y: 38
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 426e416d7fca07230800000000000000
+      internalID: 3634595079736583716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_83
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 30
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9433ddadf642d6bc0800000000000000
+      internalID: -3788331648716819639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_84
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 32
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57dc2bd86e73a33c0800000000000000
+      internalID: -4379126224305074827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Iniciar_85
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 16
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411eab9e44207ae10800000000000000
+      internalID: 2208736637250887956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7e7228565dcb47e47b92aaae68f721ef
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Boton_Iniciar_0: -573388607782296830
+      Boton_Iniciar_1: -1347103107885684776
+      Boton_Iniciar_10: -3327253581326635439
+      Boton_Iniciar_11: 358747910955015872
+      Boton_Iniciar_12: -4907756176342764749
+      Boton_Iniciar_13: 8635649416920617506
+      Boton_Iniciar_14: 3408850014797305968
+      Boton_Iniciar_15: -655649058508549121
+      Boton_Iniciar_16: -1661956057213593548
+      Boton_Iniciar_17: 7718404620238069839
+      Boton_Iniciar_18: 1062381062757664362
+      Boton_Iniciar_19: 6763604542156662396
+      Boton_Iniciar_2: 486228437793572064
+      Boton_Iniciar_20: 1564705470497834821
+      Boton_Iniciar_21: -6906737450553842507
+      Boton_Iniciar_22: -4129151579713394191
+      Boton_Iniciar_23: 435694837400735633
+      Boton_Iniciar_24: 8414574323185367512
+      Boton_Iniciar_25: 5168124574307485972
+      Boton_Iniciar_26: -3031548273247617011
+      Boton_Iniciar_27: 1709525216337295337
+      Boton_Iniciar_28: 4357697144804587360
+      Boton_Iniciar_29: -1175867146375947382
+      Boton_Iniciar_3: 4225217792427641653
+      Boton_Iniciar_30: 7067642076540460357
+      Boton_Iniciar_31: 3021934768306544835
+      Boton_Iniciar_32: -2553872366914516544
+      Boton_Iniciar_33: 4355567345543098686
+      Boton_Iniciar_34: 8794364047256588207
+      Boton_Iniciar_35: 7773864112586513743
+      Boton_Iniciar_36: -6873311810722617065
+      Boton_Iniciar_37: -4189671608962503201
+      Boton_Iniciar_38: 2497025081361742321
+      Boton_Iniciar_39: -3177407580469163988
+      Boton_Iniciar_4: 3912957918541805968
+      Boton_Iniciar_40: -7494140074072494266
+      Boton_Iniciar_41: 468286188658797652
+      Boton_Iniciar_42: -8695481555151688632
+      Boton_Iniciar_43: -1473080454506728761
+      Boton_Iniciar_44: 7739486166020916974
+      Boton_Iniciar_45: -7057001983715213634
+      Boton_Iniciar_46: -8656118436408658785
+      Boton_Iniciar_47: 6049192919661024920
+      Boton_Iniciar_48: -3756633837969902437
+      Boton_Iniciar_49: 5875241445011555935
+      Boton_Iniciar_5: -3054847054281704557
+      Boton_Iniciar_50: -6298281414940133792
+      Boton_Iniciar_51: 584759022398591690
+      Boton_Iniciar_52: -8550406015325317938
+      Boton_Iniciar_53: -691766475497887032
+      Boton_Iniciar_54: 6447495842568003074
+      Boton_Iniciar_55: -8268559054430011210
+      Boton_Iniciar_56: -1605597119650076489
+      Boton_Iniciar_57: -7972471812724109707
+      Boton_Iniciar_58: 2331934560937830068
+      Boton_Iniciar_59: 770231138229230270
+      Boton_Iniciar_6: -3302957642359571146
+      Boton_Iniciar_60: -8639240283074716477
+      Boton_Iniciar_61: -3908374735401421821
+      Boton_Iniciar_62: 1843229321902898734
+      Boton_Iniciar_63: 677900814140078412
+      Boton_Iniciar_64: 7268650474358364127
+      Boton_Iniciar_65: 7225856764850177291
+      Boton_Iniciar_66: 7468818172128378020
+      Boton_Iniciar_67: -2416929253858503858
+      Boton_Iniciar_68: 1572349074242829411
+      Boton_Iniciar_69: -5079722627450488952
+      Boton_Iniciar_7: 5081110860014720917
+      Boton_Iniciar_70: 304215656060779375
+      Boton_Iniciar_71: 8694336036714980559
+      Boton_Iniciar_72: 5143203091087827895
+      Boton_Iniciar_73: 2287117337411234853
+      Boton_Iniciar_74: -4149714842911451544
+      Boton_Iniciar_75: -2871353132905500845
+      Boton_Iniciar_76: -2141064951070587944
+      Boton_Iniciar_77: -160051355633650094
+      Boton_Iniciar_78: -5658611899612340972
+      Boton_Iniciar_79: -6304817058681551591
+      Boton_Iniciar_8: 4088056657226778119
+      Boton_Iniciar_80: 2906153574676817064
+      Boton_Iniciar_81: -5195719158690470040
+      Boton_Iniciar_82: 3634595079736583716
+      Boton_Iniciar_83: -3788331648716819639
+      Boton_Iniciar_84: -4379126224305074827
+      Boton_Iniciar_85: 2208736637250887956
+      Boton_Iniciar_9: -648186678157840889
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
